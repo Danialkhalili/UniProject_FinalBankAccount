@@ -1,2 +1,14 @@
-# UniProject_FinalBankAccount
-in this project we created a working Bank account that but this time better and more efficient.
+# Bank Account Management System
+
+A simple Python project for managing bank accounts using Object-Oriented Programming (OOP).
+
+## Features
+
+- Create bank accounts.
+- Deposit and withdraw money.
+- Prevent negative balances.
+- Store transaction history.
+- Compare bank accounts.
+- Support mathematical operators (`+` and `+=`).
+- Activate and deactivate accounts.
+- Support type conversion and boolean evaluation.
